@@ -21,7 +21,8 @@ void loop() {
   //   s3 += analogREad(S3)
   // }
 
-  
+  // Serial.print(micros());
+  // Serial.print(',');
   Serial.print(analogRead(S0));
   Serial.print(',');
   Serial.print(analogRead(S1));
